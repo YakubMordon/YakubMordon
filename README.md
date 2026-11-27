@@ -52,24 +52,33 @@
 
 ### 💻 Courses completed:
 
-| Course / Certificate                                                                                                          | Date              |
-| ------------------------------------------------------------------------------------------------------------------------------ | :---------------: |
-| [SoftServe Academy — Practical C#](https://1drv.ms/b/s!Aie4Y9L_uV0sbHE4CQ8sofiI61o?e=gAv07W)                                    | 08/2023 - 10/2023 |
-| [Meta — Introduction to Mobile Development](https://1drv.ms/b/s!Aie4Y9L_uV0scntQwllDgTUG7iM?e=AXOHyw)                          | 11/2023 - 11/2023 |
-| [Meta — Programming with JavaScript](https://1drv.ms/b/s!Aie4Y9L_uV0sczaX8IGXHYx3ZvU?e=Hb5TO6)                                 | 11/2023 - 11/2023 |
-| [Meta — Version Control](https://1drv.ms/b/s!Aie4Y9L_uV0sdTF4zWWUzqxV_AQ?e=gmLv7T)                                             | 11/2023 - 12/2023 |
-| [Meta — React Basics](https://1drv.ms/b/s!Aie4Y9L_uV0sdnGGnzKZBKtfdmc?e=YDpwxt)                                                | 12/2023 - 12/2023 |
-| [Meta — Introduction to Front-End Development](https://1drv.ms/b/s!Aie4Y9L_uV0sdyQp2Vh8YEU_oLw?e=Ohp5hw)                       | 12/2023 - 12/2023 |
-| [Meta — React Native](https://1drv.ms/b/s!Aie4Y9L_uV0seWKVs2xS9OMMlqo?e=5ZhnJm)                                                | 12/2023 - 12/2023 |
-| [Meta — Working With Data](https://1drv.ms/b/s!Aie4Y9L_uV0sgQrO1TbI5x7O8AB6?e=6qxftc)                                          | 12/2023 - 01/2024 |
-| [Meta — Principles of UX/UI Design](https://1drv.ms/b/s!Aie4Y9L_uV0sgREJH5vUoDrlAntm?e=JroyBr)                                 | 01/2024 - 01/2024 |
-| [Meta — Capstone (React App)](https://1drv.ms/b/s!Aie4Y9L_uV0sgRJy3aD6iRERzZ90?e=wgOLjq)                                       | 01/2024 - 01/2024 |
-| [Meta — HTML and CSS in depth](https://1drv.ms/b/s!Aie4Y9L_uV0sgReroIWMpWSzm_LL?e=vYBNtJ)                                      | 01/2024 - 01/2024 |
-| [Meta — Meta React Native Specialization](https://1drv.ms/b/s!Aie4Y9L_uV0sgRzl2E2Wqv5L53Pn?e=ESFkF3)                           | 01/2024 - 01/2024 |
-| [Meta — Advanced React](https://1drv.ms/b/s!Aie4Y9L_uV0sgR2cB6aWBQasYQC9?e=Mhpmw3)                                             | 01/2024 - 02/2024 |
-| [Meta — Front-End Developer Capstone](https://1drv.ms/b/s!Aie4Y9L_uV0sgSGXbJ-Yq_j6uJkm?e=w02T8G)                               | 02/2024 - 02/2024 |
-| [Meta — Coding Interview Preparation](https://1drv.ms/b/s!Aie4Y9L_uV0sgSIPRJSeGOdA0Qgr?e=A5yo7n)                                | 02/2024 - 02/2024 |
-| [Meta — Meta Front-End Developer Specialization](https://1drv.ms/b/s!Aie4Y9L_uV0sgSNQ3tu1cBxPZyfT?e=8esi8E)                    | 02/2024 - 02/2024 |
+| Course / Certificate                                                                                  |      Date       |
+| :---------------------------------------------------------------------------------------------------- | :-------------: |
+| [SoftServe Academy — Practical C#](https://1drv.ms/b/s!Aie4Y9L_uV0sbHE4CQ8sofiI61o?e=gAv07W)         | 08/2023 – 10/2023 |
+| [Meta — Front-End Developer Specialization](https://1drv.ms/b/s!Aie4Y9L_uV0sgSNQ3tu1cBxPZyfT?e=8esi8E) | 11/2023 – 02/2024 |
+| [Meta — React Native Specialization](https://1drv.ms/b/s!Aie4Y9L_uV0sgRzl2E2Wqv5L53Pn?e=ESFkF3)       | 11/2023 – 01/2024 |
+
+<details>
+<summary><strong>📚 Individual Meta course certificates (13)</strong></summary>
+<br>
+
+| Course                                                                                                        |      Date      |
+| :------------------------------------------------------------------------------------------------------------ | :------------: |
+| [Introduction to Mobile Development](https://1drv.ms/b/s!Aie4Y9L_uV0scntQwllDgTUG7iM?e=AXOHyw)                 |    11/2023     |
+| [Programming with JavaScript](https://1drv.ms/b/s!Aie4Y9L_uV0sczaX8IGXHYx3ZvU?e=Hb5TO6)                       |    11/2023     |
+| [Version Control](https://1drv.ms/b/s!Aie4Y9L_uV0sdTF4zWWUzqxV_AQ?e=gmLv7T)                                   | 11/2023 – 12/2023 |
+| [React Basics](https://1drv.ms/b/s!Aie4Y9L_uV0sdnGGnzKZBKtfdmc?e=YDpwxt)                                      |    12/2023     |
+| [Introduction to Front-End Development](https://1drv.ms/b/s!Aie4Y9L_uV0sdyQp2Vh8YEU_oLw?e=Ohp5hw)             |    12/2023     |
+| [React Native](https://1drv.ms/b/s!Aie4Y9L_uV0seWKVs2xS9OMMlqo?e=5ZhnJm)                                      |    12/2023     |
+| [Working With Data](https://1drv.ms/b/s!Aie4Y9L_uV0sgQrO1TbI5x7O8AB6?e=6qxftc)                                | 12/2023 – 01/2024 |
+| [Principles of UX/UI Design](https://1drv.ms/b/s!Aie4Y9L_uV0sgREJH5vUoDrlAntm?e=JroyBr)                       |    01/2024     |
+| [Capstone (React App)](https://1drv.ms/b/s!Aie4Y9L_uV0sgRJy3aD6iRERzZ90?e=wgOLjq)                             |    01/2024     |
+| [HTML and CSS in depth](https://1drv.ms/b/s!Aie4Y9L_uV0sgReroIWMpWSzm_LL?e=vYBNtJ)                            |    01/2024     |
+| [Advanced React](https://1drv.ms/b/s!Aie4Y9L_uV0sgR2cB6aWBQasYQC9?e=Mhpmw3)                                   | 01/2024 – 02/2024 |
+| [Front-End Developer Capstone](https://1drv.ms/b/s!Aie4Y9L_uV0sgSGXbJ-Yq_j6uJkm?e=w02T8G)                     |    02/2024     |
+| [Coding Interview Preparation](https://1drv.ms/b/s!Aie4Y9L_uV0sgSIPRJSeGOdA0Qgr?e=A5yo7n)                     |    02/2024     |
+
+</details>
 
 ---
 
