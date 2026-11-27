@@ -2,20 +2,31 @@
 
 ---
 
-### 👨‍💻 About Me:
-💻 I'm a passionate .NET Developer with 2.5+ years of hands-on experience across backend, frontend, and desktop development. My journey in IT began at the National University "Lviv Polytechnic", where I discovered my love for programming and built a strong foundation in C#, C++, and JavaScript.
+### 👨‍💻 About Me
 
-🚀 From July 2024 to May 2025, I worked as a Junior .NET Developer at Digital Cloud Technologies, focusing on desktop application development using UWP, WinUI, and WPF. This experience strengthened my skills in building modern, responsive, and user-friendly Windows applications.
+I'm a **.NET Developer** with **2.5+ years** of commercial experience building across backend, web, and Windows desktop ecosystems. Currently at **Coherent Solutions**, I focus on designing high-performance RESTful APIs, optimizing SQL queries, and supporting full-stack delivery in Agile teams.
 
-⚙️ From June 2025 to October 2025, I joined Sigma Software as a Strong Junior .NET Developer, where I worked in a full-stack role with ASP.NET, Entity Framework Core, React, and PostgreSQL, deploying and managing solutions on Microsoft Azure.
+- 🔭 **Currently working on:** Backend services with **C#**, **ASP.NET Core**, and **Entity Framework Core**, alongside **TypeScript** frontend features at **Coherent Solutions**
+- 💼 **Background:** Full-stack & cloud delivery at **Sigma Software** (ASP.NET, React, PostgreSQL, Azure) and desktop/web engineering at **Digital Cloud Technologies** (WinUI 3, UWP, WPF, ASP.NET)
+- 🎓 **Education:** B.Sc. in Computer Science — National University "Lviv Polytechnic"
+- 🌍 **Languages:** Ukrainian (Native), Polish (Native), English (Upper-Intermediate)
+- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/jakub-mordon-0a6538291/) · [jacobmordon@outlook.com](mailto:jacobmordon@outlook.com)
 
-🔁 From October 2025 to February 2026, I returned to Digital Cloud Technologies as a Junior .NET Developer, continuing to design and maintain scalable ASP.NET web applications with business logic and database integration.
+---
 
-🏢 Since February 2026, I've been working as a .NET Developer at Coherent Solutions, developing backend features with C#, ASP.NET Core, and Entity Framework Core for multiple client projects, while supporting full-stack delivery with TypeScript and building optimized RESTful APIs and SQL queries.
+### 🛠️ Tech Stack
 
-🎓 I have successfully graduated from the National University "Lviv Polytechnic" with a Bachelor's degree in Computer Science.
+**Backend & Databases**
+`C#` · `ASP.NET Core` · `Entity Framework Core` · `RESTful APIs` · `PostgreSQL` · `MS SQL`
 
-✨ I'm passionate about writing clean, maintainable code, learning new technologies, and delivering meaningful solutions that make an impact.
+**Frontend**
+`TypeScript` · `JavaScript` · `React` · `Angular` · `HTML/CSS`
+
+**Desktop (Windows)**
+`WinUI` · `UWP` · `WPF` · `XAML`
+
+**Cloud & DevOps**
+`Microsoft Azure` · `CI/CD` · `Git` · `Agile / Scrum`
 
 ---
 
