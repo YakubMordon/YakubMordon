@@ -87,10 +87,10 @@
       <img src="https://github-readme-stats.vercel.app/api?username=YakubMordon&theme=dark&show_icons=true&hide_border=true&count_private=true" alt="YakubMordon's GitHub Stats" width="380"/>
     </td>
     <td>
-      <img align="left" src="http://github-readme-streak-stats.herokuapp.com?user=YakubMordon&theme=dark&background=000000" alt="webDev's Github stats" />
+      <img align="left" src="https://streak-stats.demolab.com?user=YakubMordon&theme=dark&background=000000" alt="webDev's Github stats" />
     </td>
     <td>
-      <img height="195px" align="right" alt="webDev's Github Languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=YakubMordon&layout=compact&theme=vision-friendly-dark" />
+      <img height="195px" align="right" alt="webDev's Github Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=YakubMordon&layout=compact&theme=vision-friendly-dark" />
     </td>
   </tr>
 </table>
