@@ -21,17 +21,17 @@
 
 ### 🤝 Social media:
 
-  <div id="badges">
-    <a href="https://www.linkedin.com/in/якуб-мордонь-0a6538291" style="color:!important transparent; text-decoration: !important none;" target="_blank">
-        <img src="https://cdn-icons-png.flaticon.com/512/2504/2504799.png" width="40" height="40" alt="LinkedIn" />
-    </a>
-    <a href="https://www.instagram.com/jacob_mordon/" style="color:!important transparent; text-decoration: !important none;" target="_blank" >
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/2048px-Instagram_logo_2016.svg.png" width="40" height="40" alt="Instagram" />
-    </a>
-    <a href="https://www.facebook.com/gamer48XDD/" style="color:!important transparent; text-decoration: !important none;" target="_blank">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Facebook_Logo_%282019%29.png/640px-Facebook_Logo_%282019%29.png" width="40" height="40" alt="Facebook" />
-    </a>
-  </div>
+<div id="badges">
+  <a href="https://www.linkedin.com/in/jakub-mordon-0a6538291/" style="text-decoration: none;" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/2504/2504799.png" width="40" height="40" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/jacob_mordon/" style="text-decoration: none;" target="_blank">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/instagram.svg" width="40" height="40" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/gamer48XDD/" style="text-decoration: none;" target="_blank">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/facebook.svg" width="40" height="40" alt="Facebook" />
+  </a>
+</div>
 
 ---
 
